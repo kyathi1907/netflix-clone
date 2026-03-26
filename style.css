@@ -1,0 +1,99 @@
+*{
+    font-family: 'Segoe UI',sans-serif,Arial;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+.nav{
+    padding: 20px 40px;
+    display: flex;
+    justify-content : space-between;
+    align-items: center;
+    background-color: transparent;
+    background: transparent;
+}
+.logo{
+    color: red;
+    margin: 0;
+}
+.signin{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+}
+.signin:hover{
+    background-color: darkred;
+}
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.7)), url("img.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.content{
+    color: white;
+    text-align: center;
+    align-items: center;
+    padding-top: 130px;
+}
+.content h1{
+    margin: 0;
+    font-weight: bold;
+    font-size: 3rem;
+    line-height: 1.2;
+    max-width: 700px;
+    margin: auto;
+}
+#para{
+    margin: 6px;
+    line-height: 1.5;
+    margin-bottom: 0px;
+}
+.content p{
+    margin:0px;
+}
+.email{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.email-input{
+    color: white;
+    padding: 15px;
+    width: 230px;
+    border-radius: 5px;
+    border: none;
+    background: transparent;
+    border: 1px solid gray;
+    caret-color: white;
+}
+.email-input::placeholder{
+    color: white;
+    opacity: 0.7;
+}
+.getstart{
+    display: flex;
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+}
+.getstart:hover{
+    background-color: darkred;
+}
